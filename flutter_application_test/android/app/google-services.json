@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1047930275226",
+    "project_id": "primajasa-maintenance",
+    "storage_bucket": "primajasa-maintenance.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1047930275226:android:a8374140c9b25147f46623",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0LI7Pd9aarr1SoBP_JmCwhSyb0AhtpjA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
